@@ -1,0 +1,84 @@
+# Daily Mood Journal
+
+**Daily Mood Journal** is a simple, offline Flutter mobile app that helps users track their moods and daily reflections without needing an internet connection.  
+It’s designed with a clean, modern UI and stores all data locally on the device using `shared_preferences` or `SQLite`.
+
+---
+
+## 📱 Features
+
+- **Home Screen**
+  - Select one of 5 mood emojis (😃🙂😐☹️😢) for the day.
+  - Add an optional short note.
+  - Automatically saves mood and note locally.
+
+- **History Screen**
+  - View past entries with date, mood, and note.
+  - Edit or delete previous entries.
+
+- **Statistics Screen**
+  - View a bar chart showing the count of each mood over the past week.
+
+- **UI & Experience**
+  - Pastel colors and rounded cards for a soft, friendly look.
+  - Smooth animations and responsive layout for different screen sizes.
+  - Bottom navigation bar for quick access to Home, History, and Stats.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Flutter** 3+
+- **Dart**
+- **Local Storage**: Shared Preferences or SQLite
+- **UI**: Material Design with custom pastel color palette
+
+---
+
+## 📂 Project Structure
+
+lib/
+├── main.dart
+├── screens/
+│ ├── home_screen.dart
+│ ├── history_screen.dart
+│ └── stats_screen.dart
+├── models/
+│ └── mood_entry.dart
+├── services/
+│ └── storage_service.dart
+└── widgets/
+├── mood_selector.dart
+├── note_input.dart
+└── stats_chart.dart
+
+yaml
+Copy
+Edit
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Flutter SDK installed ([Install Guide](https://flutter.dev/docs/get-started/install))
+- Any IDE with Flutter support (VS Code, Android Studio, etc.)
+
+### Installation
+```bash
+# Clone this repository
+git clone https://github.com/yourusername/daily-mood-journal.git
+
+# Go into the project folder
+cd daily-mood-journal
+
+# Install dependencies
+flutter pub get
+
+# Run the app
+flutter run
+
+
+📜 License
+This project is licensed under the MIT License - see the LICENSE file for details.
+
