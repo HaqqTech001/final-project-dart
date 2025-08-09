@@ -67,7 +67,7 @@ Edit
 ### Installation
 ```bash
 # Clone this repository
-git clone https://github.com/yourusername/daily-mood-journal.git
+git clone https://github.com/HaqqTech001/final-project-dart.git
 
 # Go into the project folder
 cd daily-mood-journal
@@ -81,4 +81,5 @@ flutter run
 
 📜 License
 This project is licensed under the MIT License - see the LICENSE file for details.
+
 
